@@ -48,7 +48,7 @@ Local Bureaucracies and Mining Production: Evidence from Localized Societal
 Protests in Peru. *Latin American Politics and Society*, 56(3), 118–140.
 https://doi.org/10.1111/j.1548-2456.2014.00243.x
 
-Dargent, P., Feldmann, A. E., & Luna, J. P. (2017). Greater State Capacity,
+Dargent, E., Feldmann, A. E., & Luna, J. P. (2017). Greater State Capacity,
 Lesser Stateness: Lessons from the Peruvian Commodity Boom. *Politics & Society*,
 45(1), 3–34. https://doi.org/10.1177/0032329216683164
 
